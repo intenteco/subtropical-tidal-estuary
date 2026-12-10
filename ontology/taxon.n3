@@ -1,0 +1,16 @@
+@prefix ecopunk: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/hydrology/subtropical-tidal-estuary> a ecopunk:WaterBody ;
+    dct:title "Subtropical Tidal Estuary" ;
+    ecopunk:biomeId "seq-noosa-wallum" ;
+    ecopunk:hasWadeEntry <https://ecopunk.org/entity/hydrology/subtropical-tidal-estuary#wade-entry> ;
+    ecopunk:hasWatercraftLane <https://ecopunk.org/entity/hydrology/subtropical-tidal-estuary#watercraft-lane> ;
+    ecopunk:groundContact "base_y_0_skirt_1_5m" ;
+    ecopunk:gridSide "17"^^xsd:integer ;
+    ecopunk:authoredNotSurvey "true"^^xsd:boolean ;
+    ecopunk:coarseLat "-26.39"^^xsd:decimal ;
+    ecopunk:coarseLon "153.04"^^xsd:decimal ;
+    ecopunk:epochFrom 2013 ;
+    ecopunk:epochTo 2026 .

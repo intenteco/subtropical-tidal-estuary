@@ -1,0 +1,13 @@
+{
+  "schema": "synth.project/v2",
+  "name": "subtropical-tidal-estuary",
+  "domain": "biosphere",
+  "asset_kind": "water",
+  "work_packet": "TW-10",
+  "biome_id": "seq-noosa-wallum",
+  "entity_iri": "https://ecopunk.org/entity/hydrology/subtropical-tidal-estuary",
+  "entry_source": "source/subtropical-tidal-estuary.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml",
+  "license": "CC-BY-NC-ND-4.0"
+}
