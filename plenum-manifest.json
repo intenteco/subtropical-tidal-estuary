@@ -1,7 +1,7 @@
 {
   "schema_version": "yaml-ld-q42/v2",
   "asset_schema": "hmc-asset-schema/v2",
-  "@id": "https://ecopunk.org/entity/hydrology/subtropical-tidal-estuary",
+  "@id": "https://ns.civics.au/ecopunk/entity/hydrology/subtropical-tidal-estuary",
   "slug": "subtropical-tidal-estuary",
   "title": "Subtropical Tidal Estuary",
   "source_repo": "eco-intent",

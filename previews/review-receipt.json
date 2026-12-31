@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 52288,
-    "path": "\\\\?\\C:\\github\\eco-intent\\subtropical-tidal-estuary\\dist\\subtropical-tidal-estuary.10d",
+    "path": "\\/?/<workspace>/eco-intent/subtropical-tidal-estuary/dist/subtropical-tidal-estuary.10d",
     "sha256": "99c43d7a9c5e29a0371ef20bea2bc483f1a4f7e8b641a2e3ee4f567f117ebe84"
   },
   "textures": {
